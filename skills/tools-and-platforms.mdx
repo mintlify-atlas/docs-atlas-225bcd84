@@ -1,0 +1,261 @@
+---
+title: 'Tools & Platforms'
+description: 'Development tools, platforms, and infrastructure I use in my workflow'
+icon: 'toolbox'
+---
+
+<Note>
+  These are the essential tools and platforms that power my development workflow, from version control to deployment and database management.
+</Note>
+
+## Development Workflow
+
+My development process is built on industry-standard tools that enable efficient collaboration, deployment, and data management.
+
+<Tabs>
+  <Tab title="DevOps">
+    <CardGroup cols={2}>
+      <Card title="Kubernetes" icon="dharmachakra" iconType="duotone">
+        Container orchestration platform for managing production workloads. I use Kubernetes for:
+        
+        **Deployment & Scaling**
+        - Automated container deployment and scaling
+        - Load balancing and service discovery
+        - Rolling updates and rollbacks
+        - Self-healing infrastructure
+        
+        **Resource Management**
+        - Pod management and scheduling
+        - ConfigMaps and Secrets handling
+        - Persistent volume management
+        - Namespace isolation for environments
+        
+        <Info>
+          Kubernetes enables me to deploy applications with confidence, knowing they'll scale automatically and recover from failures.
+        </Info>
+      </Card>
+      
+      <Card title="Docker" icon="docker" iconType="duotone">
+        Containerization platform that ensures consistency across environments. I use Docker for:
+        
+        **Development**
+        - Local development environments
+        - Reproducible builds
+        - Multi-service applications with Docker Compose
+        - Testing in isolated environments
+        
+        **Deployment**
+        - Building production images
+        - Microservices architecture
+        - CI/CD pipeline integration
+        - Platform-agnostic deployments
+        
+        <Tip>
+          Docker containers eliminate the "it works on my machine" problem by ensuring identical environments from development to production.
+        </Tip>
+      </Card>
+    </CardGroup>
+  </Tab>
+  
+  <Tab title="Development">
+    <CardGroup cols={2}>
+      <Card title="Git" icon="git" iconType="duotone">
+        Distributed version control system essential for modern development. I use Git for:
+        
+        **Version Control**
+        - Branch-based development workflows
+        - Feature branches and pull requests
+        - Code review and collaboration
+        - Version history and rollbacks
+        
+        **Collaboration**
+        - GitHub/GitLab workflows
+        - Commit conventions and best practices
+        - Merge strategies and conflict resolution
+        - Git hooks for automation
+        
+        <Note>
+          Proficient in advanced Git operations including interactive rebasing, cherry-picking, and managing complex merge scenarios.
+        </Note>
+      </Card>
+      
+      <Card title="Prisma" icon="database" iconType="duotone">
+        Next-generation ORM for Node.js and TypeScript. I use Prisma for:
+        
+        **Data Modeling**
+        - Type-safe database access
+        - Schema-first development
+        - Database migrations
+        - Introspection and schema sync
+        
+        **Query Building**
+        - Auto-generated TypeScript types
+        - Relation queries
+        - Transaction handling
+        - Database-agnostic queries
+        
+        <Tip>
+          Prisma's type safety catches database-related bugs at compile time, significantly improving code quality.
+        </Tip>
+      </Card>
+    </CardGroup>
+  </Tab>
+  
+  <Tab title="Systems">
+    <CardGroup cols={2}>
+      <Card title="Linux" icon="linux" iconType="duotone">
+        Primary operating system for development and deployment. I use Linux for:
+        
+        **Development Environment**
+        - Command-line productivity
+        - Shell scripting (Bash, Zsh)
+        - Package management
+        - System administration
+        
+        **Server Management**
+        - Server configuration and maintenance
+        - Process management
+        - Security hardening
+        - Performance monitoring
+        
+        <Info>
+          Comfortable with various Linux distributions and proficient in terminal-based workflows.
+        </Info>
+      </Card>
+      
+      <Card title="PostgreSQL" icon="elephant" iconType="duotone">
+        Advanced open-source relational database system. I use PostgreSQL for:
+        
+        **Data Management**
+        - Relational database design
+        - Complex queries and joins
+        - Indexing and query optimization
+        - ACID transactions
+        
+        **Advanced Features**
+        - JSON/JSONB support
+        - Full-text search
+        - Stored procedures and triggers
+        - Replication and backup strategies
+        
+        <Tip>
+          PostgreSQL's reliability and feature set make it my database of choice for production applications.
+        </Tip>
+      </Card>
+    </CardGroup>
+  </Tab>
+</Tabs>
+
+## Tool Integration in Workflow
+
+<AccordionGroup>
+  <Accordion title="Development Cycle" icon="rotate">
+    My typical development workflow integrates these tools seamlessly:
+    
+    1. **Code Development**
+       - Write code in TypeScript/Rust
+       - Use Git for version control
+       - Prisma for database operations
+    
+    2. **Local Testing**
+       - Docker Compose for local services
+       - PostgreSQL as the database
+       - Linux environment for consistency
+    
+    3. **Deployment**
+       - Build Docker images
+       - Deploy to Kubernetes clusters
+       - Automated CI/CD with Git hooks
+  </Accordion>
+  
+  <Accordion title="Database Workflow" icon="database">
+    How I work with databases in my projects:
+    
+    **Schema Design**
+    - Define schema in Prisma
+    - Generate migrations
+    - Apply to PostgreSQL
+    
+    **Development**
+    - Type-safe queries with Prisma Client
+    - Transaction handling
+    - Connection pooling
+    
+    **Deployment**
+    - Run migrations in CI/CD
+    - Database backups
+    - Monitoring and optimization
+  </Accordion>
+  
+  <Accordion title="Container Orchestration" icon="dharmachakra">
+    My containerization and deployment strategy:
+    
+    **Local Development**
+    - Docker Compose for multi-service apps
+    - Volume mounting for hot reload
+    - Environment variable management
+    
+    **Production Deployment**
+    - Build optimized Docker images
+    - Push to container registry
+    - Deploy to Kubernetes
+    - Configure ingress and services
+    - Set up monitoring and logging
+  </Accordion>
+  
+  <Accordion title="Version Control Strategy" icon="code-branch">
+    Git workflow and best practices I follow:
+    
+    **Branching Strategy**
+    - Main branch for production
+    - Development branch for integration
+    - Feature branches for new work
+    - Hotfix branches for urgent fixes
+    
+    **Commit Practices**
+    - Conventional commits
+    - Atomic commits
+    - Descriptive commit messages
+    - Code review via pull requests
+  </Accordion>
+</AccordionGroup>
+
+## Platform Expertise
+
+<CardGroup cols={2}>
+  <Card title="Container Platforms" icon="box">
+    **Docker & Kubernetes**
+    - Multi-stage builds
+    - Image optimization
+    - Helm charts
+    - Service mesh basics
+  </Card>
+  
+  <Card title="Database Systems" icon="database">
+    **PostgreSQL & Prisma**
+    - Schema design
+    - Query optimization
+    - Migration strategies
+    - Backup and recovery
+  </Card>
+  
+  <Card title="Version Control" icon="code-branch">
+    **Git & GitHub**
+    - Advanced Git operations
+    - GitHub Actions
+    - Code review workflows
+    - Open source contribution
+  </Card>
+  
+  <Card title="Operating Systems" icon="server">
+    **Linux**
+    - Shell scripting
+    - System administration
+    - Process management
+    - Security best practices
+  </Card>
+</CardGroup>
+
+<Check>
+  These tools form a comprehensive development toolkit that allows me to build, test, and deploy applications efficiently and reliably.
+</Check>
