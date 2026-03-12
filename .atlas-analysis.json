@@ -1,0 +1,45 @@
+{
+  "projectType": "general",
+  "projectName": "Mohamed El-Gedawy",
+  "projectDescription": "Personal portfolio and profile of Mohamed El-Gedawy, a fullstack developer and designer specializing in Rust, TypeScript, Next.js, and cloud technologies.",
+  "theme": "palm",
+  "primaryColor": "#04abb9",
+  "lightColor": "#725be9",
+  "darkColor": null,
+  "navigation": {
+    "groups": [
+      {
+        "group": "About",
+        "pages": [
+          "introduction",
+          "background"
+        ]
+      },
+      {
+        "group": "Skills & Expertise",
+        "pages": [
+          "skills/technologies",
+          "skills/tools-and-platforms"
+        ]
+      },
+      {
+        "group": "Connect",
+        "pages": [
+          "contact"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Fullstack development with Rust, TypeScript, and Next.js",
+    "Cloud infrastructure expertise with Kubernetes and Docker",
+    "Modern web frameworks including Angular and NestJS",
+    "Database management with PostgreSQL and Prisma"
+  ],
+  "publicApiSurface": [
+    "Telegram: @m7md_ihab",
+    "Instagram: @moehabsas",
+    "TikTok: @moehabsas",
+    "GitHub: moehabsas"
+  ]
+}
